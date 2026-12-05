@@ -1,0 +1,1090 @@
+[
+  {
+    "id": "prop-1",
+    "slug": "premium-residential-plot-nanakheda",
+    "name": "Premium Residential Plot – Nanakheda",
+    "location": "Nanakheda, Ujjain",
+    "areaName": "Nanakheda",
+    "price": 2500000,
+    "priceFormatted": "₹25,00,000",
+    "pricePerSqFt": 2500,
+    "pricePerSqFtFormatted": "₹2,500 / Sq. Ft.",
+    "areaSqFt": 1000,
+    "plotDimensions": "25 × 40 Ft.",
+    "type": "Residential",
+    "status": "Available",
+    "isCornerPlot": false,
+    "roadWidth": "30 Ft. Wide Cement Road",
+    "facing": "East Facing (Vastu Compliant)",
+    "description": "Centrally positioned residential plot situated within the developed and prime residential enclave of Nanakheda. Ideal for immediate residential home construction with complete civic amenities, underground drainage, and seamless road connectivity.",
+    "longDescription": [
+      "Located in the highly sought-after neighbourhood of Nanakheda, this 1,000 sq. ft. residential plot offers an exceptional opportunity for families looking to construct their dream independent residence in Ujjain.",
+      "The plot measures 25 ft. in road frontage by 40 ft. in depth, providing an optimal rectangular aspect ratio for contemporary multi-storey architectural floor plans. It directly abuts a well-paved 30 ft. wide sector road with underground water pipelines and electricity connections ready for hookup.",
+      "With proximity to top CBSE educational institutions, shopping plazas, and the Nanakheda Bus Terminal, this location combines tranquil residential living with everyday convenience."
+    ],
+    "highlights": [
+      {
+        "label": "Plot Area",
+        "value": "1,000 Sq. Ft.",
+        "iconName": "Maximize2"
+      },
+      {
+        "label": "Plot Dimensions",
+        "value": "25 × 40 Ft.",
+        "iconName": "Ruler"
+      },
+      {
+        "label": "Road Width",
+        "value": "30 Ft. Wide",
+        "iconName": "Navigation"
+      },
+      {
+        "label": "Corner Plot",
+        "value": "Standard Frontage",
+        "iconName": "Compass"
+      },
+      {
+        "label": "Orientation",
+        "value": "East Facing",
+        "iconName": "SunMedium"
+      },
+      {
+        "label": "Road Connectivity",
+        "value": "200m from Nanakheda Main Road",
+        "iconName": "Milestone"
+      },
+      {
+        "label": "Nearby Facilities",
+        "value": "Schools, Hospitals, Markets (< 1 km)",
+        "iconName": "Building2"
+      },
+      {
+        "label": "Property Type",
+        "value": "Residential Plotted",
+        "iconName": "Home"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Nanakheda Bus Terminal",
+        "distance": "600 m",
+        "type": "Transit"
+      },
+      {
+        "name": "Indore-Ujjain 4-Lane Highway",
+        "distance": "1.2 km",
+        "type": "Highway"
+      },
+      {
+        "name": "Pushpa Mission Hospital",
+        "distance": "1.5 km",
+        "type": "Healthcare"
+      },
+      {
+        "name": "Shri Mahakaleshwar Temple",
+        "distance": "4.8 km",
+        "type": "Heritage"
+      },
+      {
+        "name": "Ujjain Junction Railway Station",
+        "distance": "3.9 km",
+        "type": "Rail"
+      }
+    ],
+    "coordinates": {
+      "lat": 23.1534,
+      "lng": 75.782
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Wide aerial survey of the residential layout showing demarcated plots",
+        "alt": "Aerial survey of residential plotted development in Nanakheda Ujjain",
+        "category": "aerial"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Clean plot boundary lines and level ground ready for construction",
+        "alt": "Plot boundary demarcations on site in Nanakheda",
+        "category": "boundary"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+        "caption": "30 ft. wide internal concrete colony road with landscaped curbs",
+        "alt": "Internal colony road facing the property",
+        "category": "road"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Surrounding residential development with completed modern independent villas",
+        "alt": "Nearby modern homes in Nanakheda neighborhood",
+        "category": "surroundings"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Architectural layout perspective of proposed independent home",
+        "alt": "Example architecture concept for 1000 sq ft plot",
+        "category": "layout"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Gated entry point and secure peripheral fencing of the enclave",
+        "alt": "Township entrance and access gate",
+        "category": "entrance"
+      }
+    ],
+    "isSampleListing": true
+  },
+  {
+    "id": "prop-2",
+    "slug": "premium-corner-plot-indore-road",
+    "name": "Premium Corner Plot – Indore Road",
+    "location": "Indore Road, Ujjain",
+    "areaName": "Indore Road",
+    "price": 3500000,
+    "priceFormatted": "₹35,00,000",
+    "pricePerSqFt": 2916,
+    "pricePerSqFtFormatted": "₹2,916 / Sq. Ft.",
+    "areaSqFt": 1200,
+    "plotDimensions": "30 × 40 Ft.",
+    "type": "Residential",
+    "status": "Available",
+    "isCornerPlot": true,
+    "roadWidth": "40 Ft. Main Sector + 30 Ft. Side Road (Dual Access)",
+    "facing": "North-East Corner (Prime Vastu Alignment)",
+    "description": "Exceptional corner residential plot with dual road access directly accessible from the rapid-growth Indore-Ujjain corridor. Outstanding ventilation, natural light, and premier connectivity towards both Ujjain city center and Indore highway.",
+    "longDescription": [
+      "Occupying a commanding corner position along the flourishing Indore Road growth corridor, this 1,200 sq. ft. parcel enjoys dual road frontages with 30 ft. and 40 ft. wide asphalt roads.",
+      "The dual orientation enables flexible architectural designs, dedicated entry/exit points, separate vehicle parking gates, and abundant natural airflow and daylight on both facades.",
+      "The Indore Road belt has emerged as Ujjain's fastest appreciating residential corridor with planned metro/rapid transit connectivity, educational campuses, and upscale gated townships."
+    ],
+    "highlights": [
+      {
+        "label": "Plot Area",
+        "value": "1,200 Sq. Ft.",
+        "iconName": "Maximize2"
+      },
+      {
+        "label": "Plot Dimensions",
+        "value": "30 × 40 Ft.",
+        "iconName": "Ruler"
+      },
+      {
+        "label": "Road Width",
+        "value": "40 Ft. & 30 Ft. Dual Road",
+        "iconName": "Navigation"
+      },
+      {
+        "label": "Corner Plot",
+        "value": "Yes (Dual Frontage)",
+        "iconName": "Compass"
+      },
+      {
+        "label": "Orientation",
+        "value": "North-East Corner",
+        "iconName": "SunMedium"
+      },
+      {
+        "label": "Road Connectivity",
+        "value": "350m off Indore-Ujjain Highway",
+        "iconName": "Milestone"
+      },
+      {
+        "label": "Nearby Facilities",
+        "value": "Commercial Hubs, Colleges & Transit",
+        "iconName": "Building2"
+      },
+      {
+        "label": "Property Type",
+        "value": "Residential Corner Plot",
+        "iconName": "Home"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Indore-Ujjain 6-Lane Expressway",
+        "distance": "350 m",
+        "type": "Highway"
+      },
+      {
+        "name": "Engineering College Campus",
+        "distance": "1.1 km",
+        "type": "Education"
+      },
+      {
+        "name": "Nanakheda Commercial Market",
+        "distance": "2.4 km",
+        "type": "Market"
+      },
+      {
+        "name": "Ujjain Railway Junction",
+        "distance": "5.5 km",
+        "type": "Rail"
+      },
+      {
+        "name": "Mahakal Temple Complex",
+        "distance": "6.2 km",
+        "type": "Heritage"
+      }
+    ],
+    "coordinates": {
+      "lat": 23.1415,
+      "lng": 75.798
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Elevated perspective of the corner plot junction with wide dual roads",
+        "alt": "Aerial view of corner plot on Indore Road Ujjain",
+        "category": "aerial"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Dual road frontage view illustrating North-East corner boundary",
+        "alt": "Dual road corner frontage view",
+        "category": "boundary"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=1200&q=80",
+        "caption": "40 ft. wide tree-lined access road leading to the highway",
+        "alt": "Wide approach avenue leading to property",
+        "category": "road"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Peaceful upscale residential surroundings with manicured open spaces",
+        "alt": "Surrounding residential neighborhood on Indore Road",
+        "category": "surroundings"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Township layout visual with planned landscaped gardens",
+        "alt": "Township layout concept",
+        "category": "layout"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1516156008625-3a9d6067fab5?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Grand entrance boulevard connecting directly to Indore corridor",
+        "alt": "Entrance boulevard",
+        "category": "entrance"
+      }
+    ],
+    "isSampleListing": true
+  },
+  {
+    "id": "prop-3",
+    "slug": "residential-plot-dewas-road",
+    "name": "Residential Plot – Dewas Road",
+    "location": "Dewas Road, Ujjain",
+    "areaName": "Dewas Road",
+    "price": 1800000,
+    "priceFormatted": "₹18,00,000",
+    "pricePerSqFt": 2000,
+    "pricePerSqFtFormatted": "₹2,000 / Sq. Ft.",
+    "areaSqFt": 900,
+    "plotDimensions": "30 × 30 Ft.",
+    "type": "Residential",
+    "status": "Available",
+    "isCornerPlot": false,
+    "roadWidth": "30 Ft. Wide Concrete Road",
+    "facing": "North Facing",
+    "description": "Budget-friendly square-shaped 900 sq. ft. residential plot on Dewas Road. Highly suitable for compact, high-efficiency home planning or steady long-term land holding in an established residential community.",
+    "longDescription": [
+      "A thoughtfully proportioned 900 sq. ft. (30 × 30 ft.) square residential parcel situated within a quiet residential neighborhood off Dewas Road.",
+      "The square geometry ensures minimal hallway wastage and maximizes usable internal carpet area for single or double-storey home designs.",
+      "Benefiting from established civil amenities including local municipal water supply, electrified street lighting, and swift connectivity towards Madhav Club, Freeganj, and Dewas highway."
+    ],
+    "highlights": [
+      {
+        "label": "Plot Area",
+        "value": "900 Sq. Ft.",
+        "iconName": "Maximize2"
+      },
+      {
+        "label": "Plot Dimensions",
+        "value": "30 × 30 Ft. (Square)",
+        "iconName": "Ruler"
+      },
+      {
+        "label": "Road Width",
+        "value": "30 Ft. Concrete Road",
+        "iconName": "Navigation"
+      },
+      {
+        "label": "Corner Plot",
+        "value": "Single Frontage",
+        "iconName": "Compass"
+      },
+      {
+        "label": "Orientation",
+        "value": "North Facing",
+        "iconName": "SunMedium"
+      },
+      {
+        "label": "Road Connectivity",
+        "value": "Direct Link to Dewas Highway",
+        "iconName": "Milestone"
+      },
+      {
+        "label": "Nearby Facilities",
+        "value": "Markets, Clinics, Transit",
+        "iconName": "Building2"
+      },
+      {
+        "label": "Property Type",
+        "value": "Residential Plotted",
+        "iconName": "Home"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Dewas Road Main Junction",
+        "distance": "400 m",
+        "type": "Transit"
+      },
+      {
+        "name": "Government Science College",
+        "distance": "1.4 km",
+        "type": "Education"
+      },
+      {
+        "name": "Freeganj Commercial Center",
+        "distance": "2.8 km",
+        "type": "Market"
+      },
+      {
+        "name": "Ujjain Junction Railway Station",
+        "distance": "3.2 km",
+        "type": "Rail"
+      },
+      {
+        "name": "Mahakaleshwar Temple",
+        "distance": "5.1 km",
+        "type": "Heritage"
+      }
+    ],
+    "coordinates": {
+      "lat": 23.167,
+      "lng": 75.815
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Overview of the quiet residential community off Dewas Road",
+        "alt": "Residential plots on Dewas Road Ujjain",
+        "category": "aerial"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Square 30x30 ft. demarcated perimeter with clear boundary pillars",
+        "alt": "Square plot boundary demarcations",
+        "category": "boundary"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Well-paved 30 ft. concrete street fronting the property",
+        "alt": "Internal road facing the property",
+        "category": "road"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Surrounding neighborhood showing established residences and green open spaces",
+        "alt": "Surrounding neighborhood houses",
+        "category": "surroundings"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Layout architectural concept for a 2-storey compact residence",
+        "alt": "Layout visual design",
+        "category": "layout"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Direct access turn-off from the Dewas arterial link road",
+        "alt": "Entry point from Dewas road",
+        "category": "entrance"
+      }
+    ],
+    "isSampleListing": true
+  },
+  {
+    "id": "prop-4",
+    "slug": "commercial-plot-freeganj",
+    "name": "Commercial Plot – Freeganj",
+    "location": "Freeganj, Ujjain",
+    "areaName": "Freeganj",
+    "price": 5500000,
+    "priceFormatted": "₹55,00,000",
+    "pricePerSqFt": 3666,
+    "pricePerSqFtFormatted": "₹3,666 / Sq. Ft.",
+    "areaSqFt": 1500,
+    "plotDimensions": "30 × 50 Ft.",
+    "type": "Commercial",
+    "status": "Available",
+    "isCornerPlot": false,
+    "roadWidth": "45 Ft. Commercial Arterial Street",
+    "facing": "West Facing (High Retail Visibility)",
+    "description": "High-visibility commercial plot located in Freeganj, the financial and commercial epicentre of Ujjain. Unmatched pedestrian and vehicular footfall, making it suited for multi-level commercial complexes, retail showrooms, or professional clinics.",
+    "longDescription": [
+      "Rare commercial plot opportunity measuring 1,500 sq. ft. situated in the bustling heart of Freeganj, Ujjain's most prominent market and business district.",
+      "Boasting an expansive 30 ft. road frontage facing a 45 ft. wide commercial thoroughfare, the property offers superb visibility and easy customer parking accessibility.",
+      "Surrounded by leading retail banks, diagnostic laboratories, corporate branches, and established restaurants, ensuring continuous daily footfall and commercial viability."
+    ],
+    "highlights": [
+      {
+        "label": "Plot Area",
+        "value": "1,500 Sq. Ft.",
+        "iconName": "Maximize2"
+      },
+      {
+        "label": "Plot Dimensions",
+        "value": "30 × 50 Ft.",
+        "iconName": "Ruler"
+      },
+      {
+        "label": "Road Width",
+        "value": "45 Ft. Commercial Road",
+        "iconName": "Navigation"
+      },
+      {
+        "label": "Commercial Zone",
+        "value": "Central Business District",
+        "iconName": "Building"
+      },
+      {
+        "label": "Orientation",
+        "value": "West Facing (Retail Frontage)",
+        "iconName": "SunMedium"
+      },
+      {
+        "label": "Footfall",
+        "value": "High Commercial Density",
+        "iconName": "TrendingUp"
+      },
+      {
+        "label": "Nearby Facilities",
+        "value": "Banks, Hotels, Transport",
+        "iconName": "Building2"
+      },
+      {
+        "label": "Property Type",
+        "value": "Commercial Land",
+        "iconName": "Briefcase"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Tower Chowk Freeganj",
+        "distance": "350 m",
+        "type": "Commercial"
+      },
+      {
+        "name": "Ujjain Junction Railway Station",
+        "distance": "950 m",
+        "type": "Rail"
+      },
+      {
+        "name": "Madhav Nagar Hospital",
+        "distance": "800 m",
+        "type": "Healthcare"
+      },
+      {
+        "name": "Nanakheda Bus Stand",
+        "distance": "2.6 km",
+        "type": "Transit"
+      },
+      {
+        "name": "Mahakaleshwar Temple",
+        "distance": "3.4 km",
+        "type": "Heritage"
+      }
+    ],
+    "coordinates": {
+      "lat": 23.176,
+      "lng": 75.7885
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Aerial vantage across Freeganj showing commercial activity and thoroughfare",
+        "alt": "Commercial aerial view in Freeganj Ujjain",
+        "category": "aerial"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Commercial frontage view along the 45 ft. wide Freeganj road",
+        "alt": "Commercial plot frontage on Freeganj road",
+        "category": "boundary"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Level construction surface prepared with municipal utility connections",
+        "alt": "Construction ready commercial plot",
+        "category": "road"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Active business streetscape with high customer accessibility",
+        "alt": "Surrounding commercial establishments",
+        "category": "surroundings"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Broad pedestrian sidewalk and customer vehicle frontage",
+        "alt": "Paved commercial frontage",
+        "category": "layout"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Proximity to Tower Chowk and leading regional commercial institutions",
+        "alt": "Tower Chowk approach",
+        "category": "entrance"
+      }
+    ],
+    "isSampleListing": true
+  },
+  {
+    "id": "prop-5",
+    "slug": "premium-plot-mahakal-corridor-area",
+    "name": "Premium Plot – Mahakal Corridor Area",
+    "location": "Ujjain, Madhya Pradesh",
+    "areaName": "Mahakal Corridor Area",
+    "price": 2800000,
+    "priceFormatted": "₹28,00,000",
+    "pricePerSqFt": 2800,
+    "pricePerSqFtFormatted": "₹2,800 / Sq. Ft.",
+    "areaSqFt": 1000,
+    "plotDimensions": "25 × 40 Ft.",
+    "type": "Residential",
+    "status": "Available",
+    "isCornerPlot": false,
+    "roadWidth": "30 Ft. Wide Heritage Link Road",
+    "facing": "East Facing (Auspicious Orientation)",
+    "description": "Prestigious residential plot situated in the transformed Mahakal Corridor sphere of influence. Excellent access to Shri Mahakaleshwar Temple and Rudrasagar while situated in a serene, controlled residential pocket.",
+    "longDescription": [
+      "Positioned within the revitalized cultural and spiritual perimeter of the Mahakal Corridor development, this 1,000 sq. ft. plot combines heritage proximity with contemporary residential living.",
+      "The Mahakal Lok corridor expansion has upgraded public infrastructure, modern drainage, lighting, and connectivity roads throughout this precinct.",
+      "An exceptional address for homeowners desiring close proximity to Ujjain's sacred core, accompanied by robust civic planning and elevated aesthetic surroundings."
+    ],
+    "highlights": [
+      {
+        "label": "Plot Area",
+        "value": "1,000 Sq. Ft.",
+        "iconName": "Maximize2"
+      },
+      {
+        "label": "Plot Dimensions",
+        "value": "25 × 40 Ft.",
+        "iconName": "Ruler"
+      },
+      {
+        "label": "Road Width",
+        "value": "30 Ft. Paved Road",
+        "iconName": "Navigation"
+      },
+      {
+        "label": "Heritage Proximity",
+        "value": "Near Mahakal Corridor",
+        "iconName": "Sparkles"
+      },
+      {
+        "label": "Orientation",
+        "value": "East Facing",
+        "iconName": "SunMedium"
+      },
+      {
+        "label": "Road Connectivity",
+        "value": "Direct Link to Harifatak Overbridge",
+        "iconName": "Milestone"
+      },
+      {
+        "label": "Nearby Facilities",
+        "value": "Temples, Ghats, Public Transport",
+        "iconName": "Building2"
+      },
+      {
+        "label": "Property Type",
+        "value": "Residential Plotted",
+        "iconName": "Home"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Mahakal Lok Entrance Plaza",
+        "distance": "950 m",
+        "type": "Heritage"
+      },
+      {
+        "name": "Shri Mahakaleshwar Jyotirlinga",
+        "distance": "1.2 km",
+        "type": "Heritage"
+      },
+      {
+        "name": "Rudrasagar Lake Promenade",
+        "distance": "800 m",
+        "type": "Lake"
+      },
+      {
+        "name": "Harifatak Overbridge",
+        "distance": "1.4 km",
+        "type": "Transit"
+      },
+      {
+        "name": "Ujjain Junction Railway Station",
+        "distance": "2.2 km",
+        "type": "Rail"
+      }
+    ],
+    "coordinates": {
+      "lat": 23.184,
+      "lng": 75.768
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1592595896551-12b371d546d5?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Scenic landscape setting within the broader Mahakal Corridor urban precinct",
+        "alt": "Mahakal Corridor precinct land in Ujjain",
+        "category": "aerial"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Demarcated residential plot boundary ready for custom architectural planning",
+        "alt": "Boundary view of plot in Mahakal Corridor area",
+        "category": "boundary"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+        "caption": "30 ft. paved colony road with underground stormwater and utility conduits",
+        "alt": "Paved colony road in Mahakal area",
+        "category": "road"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80",
+        "caption": "High-quality low-rise residences developed in the immediate neighborhood",
+        "alt": "Neighborhood residences",
+        "category": "surroundings"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Sample traditional-contemporary home design suitable for 25x40 plot",
+        "alt": "Sample house layout concept",
+        "category": "layout"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1516156008625-3a9d6067fab5?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Approach boulevard connecting to the heritage corridor and bypass",
+        "alt": "Approach boulevard",
+        "category": "entrance"
+      }
+    ],
+    "isSampleListing": true
+  },
+  {
+    "id": "prop-6",
+    "slug": "residential-plot-ved-nagar",
+    "name": "Residential Plot – Ved Nagar",
+    "location": "Ved Nagar, Ujjain",
+    "areaName": "Ved Nagar",
+    "price": 2200000,
+    "priceFormatted": "₹22,00,000",
+    "pricePerSqFt": 2000,
+    "pricePerSqFtFormatted": "₹2,000 / Sq. Ft.",
+    "areaSqFt": 1100,
+    "plotDimensions": "25 × 44 Ft.",
+    "type": "Residential",
+    "status": "Available",
+    "isCornerPlot": false,
+    "roadWidth": "30 Ft. Wide Concrete Sector Road",
+    "facing": "North-West Facing",
+    "description": "Peaceful residential plot measuring 1,100 sq. ft. nestled in the established and family-friendly residential enclave of Ved Nagar. Complete with parks, reliable water connection, and quick access to Nanakheda and Rishi Nagar.",
+    "longDescription": [
+      "Ved Nagar stands as one of Ujjain's most stable, tranquil, and established family residential sectors. This 1,100 sq. ft. plot offers a generous 44 ft. depth, allowing for ample backyard garden space or car parking porch.",
+      "The locality features established community parks, grocery stores, primary schools, and reliable municipal drinking water infrastructure.",
+      "Only 5 minutes away from Nanakheda Bus Terminal and Indore Road, making daily commuting and family needs effortless."
+    ],
+    "highlights": [
+      {
+        "label": "Plot Area",
+        "value": "1,100 Sq. Ft.",
+        "iconName": "Maximize2"
+      },
+      {
+        "label": "Plot Dimensions",
+        "value": "25 × 44 Ft.",
+        "iconName": "Ruler"
+      },
+      {
+        "label": "Road Width",
+        "value": "30 Ft. Sector Road",
+        "iconName": "Navigation"
+      },
+      {
+        "label": "Corner Plot",
+        "value": "Single Frontage",
+        "iconName": "Compass"
+      },
+      {
+        "label": "Orientation",
+        "value": "North-West Facing",
+        "iconName": "SunMedium"
+      },
+      {
+        "label": "Road Connectivity",
+        "value": "Immediate Link to Rishi Nagar & Nanakheda",
+        "iconName": "Milestone"
+      },
+      {
+        "label": "Nearby Facilities",
+        "value": "Parks, Schools, Local Markets",
+        "iconName": "Building2"
+      },
+      {
+        "label": "Property Type",
+        "value": "Residential Plotted",
+        "iconName": "Home"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Ved Nagar Community Park",
+        "distance": "250 m",
+        "type": "Park"
+      },
+      {
+        "name": "Rishi Nagar Market",
+        "distance": "850 m",
+        "type": "Market"
+      },
+      {
+        "name": "Nanakheda Bus Stand",
+        "distance": "1.4 km",
+        "type": "Transit"
+      },
+      {
+        "name": "Indore Road Junction",
+        "distance": "1.8 km",
+        "type": "Highway"
+      },
+      {
+        "name": "Ujjain Railway Junction",
+        "distance": "4.1 km",
+        "type": "Rail"
+      }
+    ],
+    "coordinates": {
+      "lat": 23.159,
+      "lng": 75.789
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Aerial overview of Ved Nagar peaceful residential colony",
+        "alt": "Ved Nagar residential layout Ujjain",
+        "category": "aerial"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Frontage demarcation with clear survey pegs and level terrain",
+        "alt": "Plot boundary markers",
+        "category": "boundary"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Well-maintained 30 ft. wide residential road with shaded avenues",
+        "alt": "Internal sector road",
+        "category": "road"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Established independent houses and quiet residential ambiance",
+        "alt": "Surrounding residential neighborhood",
+        "category": "surroundings"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Colony site plan illustrating plot layout and green buffer zones",
+        "alt": "Site layout",
+        "category": "layout"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Neighborhood entry gate from the main connecting ring road",
+        "alt": "Neighborhood entry point",
+        "category": "entrance"
+      }
+    ],
+    "isSampleListing": true
+  },
+  {
+    "id": "prop-7",
+    "slug": "investment-plot-agar-road",
+    "name": "Investment Plot – Agar Road",
+    "location": "Agar Road, Ujjain",
+    "areaName": "Agar Road",
+    "price": 1500000,
+    "priceFormatted": "₹15,00,000",
+    "pricePerSqFt": 1875,
+    "pricePerSqFtFormatted": "₹1,875 / Sq. Ft.",
+    "areaSqFt": 800,
+    "plotDimensions": "20 × 40 Ft.",
+    "type": "Residential",
+    "status": "Available",
+    "isCornerPlot": false,
+    "roadWidth": "30 Ft. Wide Colony Road",
+    "facing": "East Facing",
+    "description": "Affordable entry-level 800 sq. ft. residential plot on Agar Road. Positioned in a rapidly expanding development belt with upcoming infrastructure, offering sensible ticket size for first-time buyers and prudent land acquisitions.",
+    "longDescription": [
+      "Agar Road is witnessing sustained infrastructure investments and systematic urban expansion towards the northern sector of Ujjain.",
+      "This 800 sq. ft. (20 × 40 ft.) rectangular parcel provides an accessible pricing point under ₹20 Lakhs, making it particularly attractive for disciplined budget planning.",
+      "Clear demarcation, level soil topography, and immediate proximity to newly widened arterial roads supporting swift city transit."
+    ],
+    "highlights": [
+      {
+        "label": "Plot Area",
+        "value": "800 Sq. Ft.",
+        "iconName": "Maximize2"
+      },
+      {
+        "label": "Plot Dimensions",
+        "value": "20 × 40 Ft.",
+        "iconName": "Ruler"
+      },
+      {
+        "label": "Road Width",
+        "value": "30 Ft. Colony Road",
+        "iconName": "Navigation"
+      },
+      {
+        "label": "Budget Friendly",
+        "value": "Under ₹20 Lakhs",
+        "iconName": "Wallet"
+      },
+      {
+        "label": "Orientation",
+        "value": "East Facing",
+        "iconName": "SunMedium"
+      },
+      {
+        "label": "Road Connectivity",
+        "value": "500m to Agar Road Highway",
+        "iconName": "Milestone"
+      },
+      {
+        "label": "Nearby Facilities",
+        "value": "Transport Hubs, Daily Markets",
+        "iconName": "Building2"
+      },
+      {
+        "label": "Property Type",
+        "value": "Residential Plotted",
+        "iconName": "Home"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Agar Road Highway Hub",
+        "distance": "500 m",
+        "type": "Highway"
+      },
+      {
+        "name": "Ujjain Engineering College",
+        "distance": "2.1 km",
+        "type": "Education"
+      },
+      {
+        "name": "Chhatri Chowk",
+        "distance": "3.5 km",
+        "type": "Market"
+      },
+      {
+        "name": "Ujjain Junction Railway Station",
+        "distance": "4.2 km",
+        "type": "Rail"
+      },
+      {
+        "name": "Mahakaleshwar Temple",
+        "distance": "4.7 km",
+        "type": "Heritage"
+      }
+    ],
+    "coordinates": {
+      "lat": 23.205,
+      "lng": 75.795
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Expansive green layout perspective across the Agar Road residential sector",
+        "alt": "Agar Road plotted layout in Ujjain",
+        "category": "aerial"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Level ground plot boundary clearly demarcated with concrete boundary pillars",
+        "alt": "Plot boundary demarcation pillars",
+        "category": "boundary"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+        "caption": "30 ft. wide internal concrete colony road",
+        "alt": "Internal colony road",
+        "category": "road"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Surrounding residential neighborhood with ongoing development",
+        "alt": "Surrounding development",
+        "category": "surroundings"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Concept architecture for an efficient 800 sq ft two-storey house",
+        "alt": "Architectural concept",
+        "category": "layout"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1516156008625-3a9d6067fab5?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Main connecting road entrance from Agar highway corridor",
+        "alt": "Agar road entrance",
+        "category": "entrance"
+      }
+    ],
+    "isSampleListing": true
+  },
+  {
+    "id": "prop-8",
+    "slug": "commercial-land-maksi-road",
+    "name": "Commercial Land – Maksi Road",
+    "location": "Maksi Road, Ujjain",
+    "areaName": "Maksi Road",
+    "price": 4500000,
+    "priceFormatted": "₹45,00,000",
+    "pricePerSqFt": 2250,
+    "pricePerSqFtFormatted": "₹2,250 / Sq. Ft.",
+    "areaSqFt": 2000,
+    "plotDimensions": "40 × 50 Ft.",
+    "type": "Commercial",
+    "status": "Available",
+    "isCornerPlot": false,
+    "roadWidth": "60 Ft. Wide Industrial / Commercial Corridor",
+    "facing": "North-Facing (Highway Frontage)",
+    "description": "Substantial 2,000 sq. ft. commercial parcel located directly along the Maksi Road commercial highway belt. High heavy-vehicle and commercial transit accessibility, ideally suited for warehousing, logistics facilities, wholesale distribution, or commercial showrooms.",
+    "longDescription": [
+      "Maksi Road serves as Ujjain's primary industrial and logistics corridor, connecting directly towards Maksi, Shajapur, and key regional distribution networks.",
+      "This 2,000 sq. ft. plot boasts an impressive 40 ft. wide direct frontage onto a 60 ft. wide arterial road, accommodating large commercial vehicles, loading bays, and customer parking.",
+      "The location benefits from industrial-grade 3-phase power availability, broad turning radius, and clear boundary documentation."
+    ],
+    "highlights": [
+      {
+        "label": "Plot Area",
+        "value": "2,000 Sq. Ft.",
+        "iconName": "Maximize2"
+      },
+      {
+        "label": "Plot Dimensions",
+        "value": "40 × 50 Ft.",
+        "iconName": "Ruler"
+      },
+      {
+        "label": "Road Width",
+        "value": "60 Ft. Wide Arterial Road",
+        "iconName": "Navigation"
+      },
+      {
+        "label": "Heavy Vehicle Access",
+        "value": "Suitable for Commercial Trucks",
+        "iconName": "Truck"
+      },
+      {
+        "label": "Orientation",
+        "value": "North Facing Highway Frontage",
+        "iconName": "SunMedium"
+      },
+      {
+        "label": "Road Connectivity",
+        "value": "Direct Link to Maksi & Dewas Bypass",
+        "iconName": "Milestone"
+      },
+      {
+        "label": "Nearby Facilities",
+        "value": "Transport Yards, Warehouses, Fuel Stations",
+        "iconName": "Building2"
+      },
+      {
+        "label": "Property Type",
+        "value": "Commercial Land",
+        "iconName": "Briefcase"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Maksi Road Industrial Area",
+        "distance": "450 m",
+        "type": "Industrial"
+      },
+      {
+        "name": "Ujjain-Dewas Bypass Junction",
+        "distance": "1.8 km",
+        "type": "Highway"
+      },
+      {
+        "name": "Ujjain Goods Railway Shed",
+        "distance": "2.7 km",
+        "type": "Logistics"
+      },
+      {
+        "name": "Freeganj Central Market",
+        "distance": "4.5 km",
+        "type": "Market"
+      },
+      {
+        "name": "Mahakaleshwar Temple",
+        "distance": "6.8 km",
+        "type": "Heritage"
+      }
+    ],
+    "coordinates": {
+      "lat": 23.182,
+      "lng": 75.825
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Broad aerial perspective of the Maksi Road logistics and commercial corridor",
+        "alt": "Commercial land aerial on Maksi Road Ujjain",
+        "category": "aerial"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+        "caption": "40 ft. wide frontage with reinforced heavy-vehicle access points",
+        "alt": "Commercial frontage on Maksi Road",
+        "category": "boundary"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=1200&q=80",
+        "caption": "60 ft. wide paved road accommodating multi-axle commercial transport",
+        "alt": "Wide arterial road facing the property",
+        "category": "road"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Neighboring commercial establishments and logistics warehouses",
+        "alt": "Neighboring commercial units",
+        "category": "surroundings"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Layout architectural concept for a commercial showroom or warehouse facility",
+        "alt": "Commercial structure concept",
+        "category": "layout"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Access link from the primary Maksi-Ujjain national highway segment",
+        "alt": "Highway approach point",
+        "category": "entrance"
+      }
+    ],
+    "isSampleListing": true
+  }
+]
